@@ -1,5 +1,145 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Software, skills and workflow automation</title><meta name="description" content="We build software, build AI skills and automate complex workflows for small businesses, connected to the tools you already use."><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://nowprojects.ai/"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="style.css"></head><body data-page="Home">
+<html lang="en"><head><meta charset="utf-8"><title>Software, skills and workflow automation</title><meta name="description" content="We build software, build AI skills and automate complex workflows for small businesses, connected to the tools you already use."><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://nowprojects.ai/"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"><style>/* Colors, type and spacing follow nowprojects.ai */
+:root{color-scheme:light;--ink:#0b1426;--soft:#4f5b73;--blue:#0057ff;--bg:#f6f8fc;--tint:#eaf0fb;--line:#d6deec;--chip:#e3ebff;--head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(40px,5vw,64px);font-weight:800;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--blue)}
+h2{font-size:clamp(30px,3.4vw,42px);letter-spacing:-.01em;max-width:18em}
+h3{font-size:21px;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px}
+.in{width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+.sec{padding-block:clamp(60px,7vw,88px)}
+.tint{background:var(--tint)}
+.eye{font:500 13px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.lead{font-size:18px;color:var(--soft);max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:10px;border:1px solid transparent;background:var(--blue);color:#fff;font:600 15px/1.3 Inter,"Segoe UI",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#0047d6}
+.btn.alt{background:#fff;color:var(--ink);border-color:var(--line)}.btn.alt:hover{border-color:var(--ink)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px}
+.pill{font:500 12px/1.4 var(--mono);padding:3px 9px;border-radius:99px;white-space:nowrap}
+.ok{color:#00684b;background:#dcf3ea}.red{color:#b21d28;background:#fbe6e7}.amber{color:#7a5b00;background:#faf1d2}.blue{color:#0047d6;background:var(--chip)}
+.tag{display:inline-block;font:400 13px/1.4 var(--mono);padding:3px 9px;border-radius:6px;color:#0047d6;background:var(--chip)}
+
+header{position:sticky;top:0;z-index:5;background:#f6f8fce0;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{font:800 20px/1 var(--head);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav{display:flex;gap:24px;font-size:15px;color:var(--soft)}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:center;padding-block:clamp(44px,6vw,80px)}
+.hero .lead{margin:20px 0 28px}
+.go{display:flex;flex-wrap:wrap;gap:12px}.hero small{display:block;margin-top:20px;font-size:14px;color:var(--soft)}
+.sum{padding:22px;box-shadow:0 20px 50px -30px #0057ff73}
+.sum>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sum h2{font-size:19px}
+.eg{font:400 12px/1.4 var(--mono);color:var(--soft);border:1px dashed #b4bfd3;border-radius:6px;padding:3px 9px;white-space:nowrap}
+.sum li{display:grid;grid-template-columns:minmax(0,1fr) auto 84px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
+.sum li b{font:500 15px var(--mono)}.sum .pill{justify-self:end}
+.meter{background:var(--tint);border-radius:10px;padding:14px;margin-top:16px;font-size:14px;color:var(--soft)}
+.meter p{display:flex;justify-content:space-between;gap:10px}.meter b{color:var(--ink)}
+.meter div{display:flex;gap:3px;margin-top:9px}.meter i{flex:1;height:7px;border-radius:2px;background:#ccd6e8}.meter i.on{background:var(--blue)}
+
+.fam{background:#fff;border-block:1px solid var(--line);padding-block:32px}
+.fam .in{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px 24px}
+.fam .eye{color:#c8242f;margin:0}
+.fam ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px}
+.fam li{position:relative;padding-left:20px;font-size:15px;line-height:1.55;color:var(--soft)}
+.fam li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;border-radius:2px;background:#c8242f}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.grid .card{padding:28px}
+.grid h3{margin:14px 0 8px}.grid p{color:var(--soft)}
+.src{display:inline-block;margin-top:10px;font-size:14px;color:var(--soft);text-underline-offset:3px}
+.uses{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:var(--soft)}
+.uses span{font:400 13px/1.4 var(--mono);color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 10px}
+
+.demo{margin-top:36px;overflow:hidden;display:grid;grid-template-columns:330px minmax(0,1fr)}
+.list{border-right:1px solid var(--line);background:#fbfcfe}
+.list button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;width:100%;padding:15px 20px;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:15px/1.45 Inter,"Segoe UI",system-ui,sans-serif;text-align:left;cursor:pointer}
+.list button:hover{background:var(--tint)}
+.list b{font-weight:600}.list time{font:400 13px/1.7 var(--mono);color:var(--soft)}
+.list .sub{grid-column:1/-1;color:var(--soft)}.list .pill{justify-self:start;margin-top:4px}
+.list [aria-selected=true]{background:var(--blue);color:#fff}
+.list [aria-selected=true] :is(time,.sub){color:#fff}
+.pane{padding:28px clamp(18px,3vw,34px)}.pane[hidden]{display:none}
+.lab{font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:22px 0 8px}
+.pane h3+.lab{margin-top:18px}
+.did{display:grid;gap:6px;font-size:15px}
+.did li{position:relative;padding-left:18px}.did li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--ink)}
+.reply{background:var(--tint);border-radius:10px;padding:14px 16px}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:18px;font-size:14px;color:var(--soft)}
+.act .btn:disabled{background:#dcf3ea;color:#00684b;cursor:default}
+
+.rows{display:grid;gap:12px;margin-top:36px}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:center;padding:20px 24px}
+.note{margin-top:22px;max-width:75ch;color:var(--soft);font-size:15px}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px;border-top:2px solid var(--ink);padding-top:22px;counter-reset:s}
+.steps li{counter-increment:s}.steps li::before{content:"0" counter(s);font:500 14px var(--mono);color:var(--blue)}
+.steps h3{margin:8px 0}.steps p,.facts p{font-size:15px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:56px}
+.facts li{border-left:2px solid var(--blue);padding-left:16px}.facts h3{margin-bottom:6px}
+
+.talk{background:var(--ink);color:#f6f8fc;border-radius:18px;padding:clamp(24px,5vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(28px,4vw,52px);align-items:center}
+.talk .lead,.talk .say{color:#c3cbda}.talk .lead{font-size:17px}.talk .say{margin-top:18px;font-size:15px}
+.talk .say a{font-family:var(--mono);color:#fff;text-underline-offset:4px;display:inline-block;padding-block:8px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form .full,fieldset,.status{grid-column:1/-1}
+label,legend{font-weight:500;font-size:14px;color:#dbe1ec}
+input,select,textarea{display:block;width:100%;margin-top:6px;min-height:46px;padding:10px 12px;font:500 16px/1.4 Inter,"Segoe UI",system-ui,sans-serif;border:1px solid #6b778f;border-radius:8px;background:#1e2637;color:#f6f8fc}
+textarea{min-height:96px;resize:vertical}
+fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:9px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #6b778f;border-radius:8px;background:#1e2637;cursor:pointer}
+.opts input{position:absolute;inset:0;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.opts label:has(:checked){background:var(--blue);border-color:var(--blue);color:#fff}
+.opts label:has(:focus-visible){outline:3px solid #7aa7ff;outline-offset:2px}
+.hp{position:absolute;left:-9999px}
+.status{padding:12px 14px;border-radius:8px;background:#1e2637;font-size:15px}
+footer{padding-block:36px;font-size:14px;color:var(--soft)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+
+@media(max-width:900px){
+ .hero,.talk{grid-template-columns:minmax(0,1fr)}
+ .fam .in{grid-template-columns:minmax(0,1fr)}.fam ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .demo{grid-template-columns:minmax(0,1fr)}.list{border-right:0}.list .sub{display:none}
+ .list button{padding:12px 18px}
+}
+@media(max-width:620px){
+ header nav{display:none}header .btn{padding-inline:14px}
+ .fam ul,.grid,.steps,.facts,form{grid-template-columns:minmax(0,1fr)}
+ .rows li{grid-template-columns:minmax(0,1fr)}.rows .pill{justify-self:start}
+ .sum{padding:18px}.grid .card{padding:22px}
+}
+
+/* Rental offer page */
+.watch{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.watch figure{margin:0;justify-self:center;width:min(100%,310px)}
+.watch video{display:block;width:100%;aspect-ratio:9/16;border-radius:22px;border:6px solid var(--ink);background:var(--ink);box-shadow:0 24px 60px -28px #0057ff8c}
+.watch figcaption{margin-top:10px;text-align:center;font-size:14px;color:var(--soft)}
+.three .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.deal{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:36px}
+.deal .card{padding:clamp(22px,3vw,34px)}
+.ticks{display:grid;gap:14px;margin-top:20px}
+.ticks li{position:relative;padding-left:32px}
+.ticks li::before{content:"";position:absolute;left:4px;top:4px;width:7px;height:13px;border:solid #00936a;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.pay{border:2px solid var(--blue)}.pay>p{color:var(--soft)}.pay b{color:var(--ink)}
+.pay .big{font:800 60px/1 var(--head);color:var(--ink);margin-bottom:14px}.big span{font:500 16px Inter,"Segoe UI",sans-serif;color:var(--soft);margin-left:10px}
+.pay .btn{width:100%;justify-content:center;margin:20px 0}
+.safe{background:#dcf3ea;color:#063f30;border-radius:10px;padding:18px}.safe h3{margin-bottom:8px}
+.faq{margin-top:28px;max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{padding:18px 0;font-weight:600;font-size:17px;cursor:pointer}
+.faq p{padding-bottom:20px;color:var(--soft);max-width:70ch}
+footer a{display:inline-flex;align-items:center;min-height:44px;margin-block:-10px}
+@media(max-width:900px){.watch,.deal{grid-template-columns:minmax(0,1fr)}.three .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.three .grid{grid-template-columns:minmax(0,1fr)}}
+</style></head><body data-page="Home">
 <header><div class="in"><a class="logo" href="./">NowProjects.ai</a><nav aria-label="On this page"><a href="#home-work">What we do</a><a href="#home-demo">Example</a><a href="#home-steps">How it works</a></nav><a class="btn" href="#home-contact">Talk to us</a></div></header><main><div class="in hero"><div><p class="eye">AI consulting for small businesses</p><h1>Build software.<br>Build skills.<br><em>Automate complex workflows.</em></h1><p class="lead">Tell us how the work gets done today. We build what is missing, teach AI your way of doing it, and connect the steps from start to finish.</p><div class="go"><a class="btn" href="#home-contact">Tell us what to build</a><a class="btn alt" href="#home-demo">See an example</a></div><small>You decide which steps wait for your approval.</small></div>
 <div class="card sum"><div><h2>New order, start to finish</h2><span class="eg">Example</span></div><ul><li>Read the request<b>1</b><span class="pill ok">Done</span></li><li>Check stock and calendar<b>2</b><span class="pill ok">Done</span></li><li>Price it your way<b>3</b><span class="pill ok">Done</span></li><li>Approve the quote<b>4</b><span class="pill blue">Your OK</span></li><li>Schedule the job<b>5</b><span class="pill amber">Next</span></li><li>Send the invoice<b>6</b><span class="pill amber">Next</span></li></ul><div class="meter"><p>Steps done before you step in<b>3 of 6</b></p><div aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div></div></div>
 <div class="fam"><div class="in"><p class="eye">Sound familiar?</p><ul><li>One job passes through five apps and three people</li><li>The software you pay for does almost what you need</li><li>The whole process depends on one spreadsheet</li><li>Only one person knows how it really works</li><li>You explain the same task to AI again every time</li><li>Work stops because nobody saw the next step</li></ul></div></div>
@@ -18,4 +158,56 @@
 <label for="home-phone">Phone<input id="home-phone" name="phone" type="tel" autocomplete="tel"></label>
 <label class="full" for="home-msg">Tell us about the work<textarea id="home-msg" name="message"></textarea></label>
 <div class="full"><button class="btn">Send</button></div><p class="status" role="status" hidden></p></form></div></div></section></main><footer><div class="in"><span>© 2026 NowProjects.ai. Software, skills and workflow automation.</span><a href="vulnerability-response/">ServiceNow Vulnerability Response</a></div></footer>
-<script src="site.js"></script></body></html>
+<script>// The example inbox at the top of each page: pick a message, approve a draft.
+for(const d of document.querySelectorAll('.demo')){
+  const tabs=[...d.querySelectorAll('[role=tab]')],panes=[...d.querySelectorAll('.pane')];
+  const pick=i=>tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1;panes[j].hidden=i!==j});
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>pick(i));
+    t.addEventListener('keydown',e=>{
+      const n={ArrowDown:1,ArrowUp:-1}[e.key];
+      if(n){e.preventDefault();const k=(i+n+tabs.length)%tabs.length;pick(k);tabs[k].focus()}
+    });
+  });
+  for(const b of d.querySelectorAll('.act button'))b.addEventListener('click',()=>{
+    b.disabled=true;b.textContent='Approved';b.nextElementSibling.textContent='In a real setup, this would now be sent.';
+  });
+}
+
+// Inquiry forms. They post to the same Google Apps Script the previous nowprojects.ai form used,
+// which reads: name, email, company, role, message. Which page the inquiry came from, and the
+// boxes the visitor picked, go at the top of the message so they always come through. The page is
+// also added after the name, because the script puts the name in the email subject.
+const SEND_TO='https://script.google.com/macros/s/AKfycbw3wwTaWO8wDZpUdl5jQrsQxEVdoYnqrHHnjpfU4HqMsVuTrtO_fAtf9j01_pE7PhJB/exec';
+let first=document.body.dataset.page,from='direct';
+try{
+  if(!sessionStorage.firstPage){
+    sessionStorage.firstPage=first;
+    sessionStorage.cameFrom=new URLSearchParams(location.search).get('utm_source')||document.referrer||'direct';
+  }
+  first=sessionStorage.firstPage;from=sessionStorage.cameFrom;
+}catch(e){}
+for(const f of document.forms)f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const out=f.querySelector('.status'),btn=f.querySelector('button');
+  const say=s=>{out.textContent=s;out.hidden=false};
+  if(!f.checkValidity()){say('Please add your name and a valid email.');f.reportValidity();return}
+  const d=new FormData(f),get=k=>(d.get(k)||'').trim();
+  const lines=[
+    ['Page',f.dataset.page],['First page seen',first],['Came from',from],
+    ['Kind of business',get('business-type')],[f.dataset.page==='Home'?'Needs':'Takes the most time',d.getAll('time-sink').join(', ')],
+    ['Wants',get('want')],['Doors',get('doors')],['Lists on',d.getAll('sites').join(', ')],['Best time',get('when')],['Phone',get('phone')],
+  ].filter(([,v])=>v).map(([k,v])=>k+': '+v);
+  btn.disabled=true;btn.textContent='Sending...';
+  try{
+    const r=await fetch(SEND_TO,{method:'POST',body:new URLSearchParams({
+      name:get('name')+' ('+f.dataset.page+')',email:get('email'),company:get('company'),role:'',_honey:get('_honey'),
+      message:lines.join('\n')+'\n\n'+(get('message')||'(no message)'),
+    })});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||!j.ok)throw new Error(j.error||'failed');
+    f.reset();say('Thanks, we have your note. We will write back soon.');
+  }catch(err){say('That did not send. Please try again in a minute.')}
+  btn.disabled=false;btn.textContent='Send';
+});
+</script></body></html>
