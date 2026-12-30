@@ -13,6 +13,18 @@ for(const d of document.querySelectorAll('.demo')){
     b.disabled=true;b.textContent='Approved';b.nextElementSibling.textContent='In a real setup, this would now be sent.';
   });
 }
+// The cost calculator on the rentals page.
+if(document.getElementById('r-c-hours')){
+  const n=k=>+document.getElementById('r-c-'+k).value,put=(id,x)=>document.getElementById(id).textContent=x;
+  const add=()=>{
+    for(const o of document.querySelectorAll('.sliders output'))o.textContent=o.dataset.pre+document.getElementById(o.htmlFor.value).value+o.dataset.post;
+    put('r-total','$'+(n('hours')*52*n('worth')+n('empty')*n('rent')).toLocaleString('en-US'));
+    put('r-hours',(n('hours')*52).toLocaleString('en-US')+' hours');
+  };
+  document.querySelector('.sliders').addEventListener('input',add);add();
+}
+// A plan button without a checkout link opens the form with "ready to sign up" picked.
+for(const a of document.querySelectorAll('[data-ready]'))a.addEventListener('click',()=>{document.getElementById('r-want1').checked=true});
 
 // Inquiry forms. They post to the same Google Apps Script the previous nowprojects.ai form used,
 // which reads: name, email, company, role, message. Which page the inquiry came from, and the

@@ -123,7 +123,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32p
 .watch video{display:block;width:100%;aspect-ratio:9/16;border-radius:22px;border:6px solid var(--ink);background:var(--ink);box-shadow:0 24px 60px -28px #0057ff8c}
 .watch figcaption{margin-top:10px;text-align:center;font-size:14px;color:var(--soft)}
 .three .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.deal{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:36px}
+.deal{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:36px}
 .deal .card{padding:clamp(22px,3vw,34px)}
 .ticks{display:grid;gap:14px;margin-top:20px}
 .ticks li{position:relative;padding-left:32px}
@@ -139,6 +139,34 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32p
 footer a{display:inline-flex;align-items:center;min-height:44px;margin-block:-10px}
 @media(max-width:900px){.watch,.deal{grid-template-columns:minmax(0,1fr)}.three .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.three .grid{grid-template-columns:minmax(0,1fr)}}
+.dark{background:var(--ink);color:#f6f8fc}.dark .lead{color:#c3cbda}
+.cost{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.sliders{display:grid;gap:20px;margin-top:30px}
+.sliders span{display:flex;justify-content:space-between;gap:16px;font-size:16px}.sliders output{font:600 18px var(--mono);color:#fff}
+.sliders input{min-height:32px;margin:2px 0 0;padding:0;border:0;background:none;accent-color:#5b93ff;cursor:pointer}
+.bill{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(24px,3vw,36px)}
+.bill .big{font:800 clamp(52px,6vw,76px)/1.05 var(--head);color:#c8242f;letter-spacing:-.02em}
+.bill .btn{width:100%;justify-content:center;margin:22px 0 16px}.tiny{font-size:14px;color:var(--soft)}
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.pains li{padding:26px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}.pains p{color:var(--soft)}.pains .pill{margin-top:auto}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px;counter-reset:f}
+.flow li{position:relative;counter-increment:f;padding:22px 18px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.flow li::before{content:counter(f);font:800 28px/1 var(--head);color:var(--blue)}
+.flow p{font-size:15px;color:var(--soft)}.flow .pill{margin-top:auto;white-space:normal}.flow .me{border:2px solid var(--ink)}
+.versus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.versus .card{padding:28px}.versus ul{display:grid;gap:10px;margin-top:16px;color:var(--soft)}
+.versus .win{background:var(--blue);border-color:var(--blue);color:#fff}.versus .win ul{color:#fff}
+.ticks b{display:block}
+@media(max-width:900px){.cost{grid-template-columns:minmax(0,1fr)}.pains{grid-template-columns:repeat(2,minmax(0,1fr))}.flow,.versus{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.pains{grid-template-columns:minmax(0,1fr)}}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.plans .card{padding:clamp(22px,3vw,34px);border:1px solid var(--line);display:flex;flex-direction:column}.plans .best{border:2px solid var(--blue)}
+.plans h3{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.plans .btn{margin:auto 0 0}.plans .card>p:not(.big){margin-bottom:22px}
+#rentals-offer .safe{padding:clamp(22px,3vw,34px);margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 36px}.safe h3{grid-column:1/-1;font-size:26px}.deal .ticks{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px}
+.unsure{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:26px;font-weight:600}
+.talk .go{margin-top:22px}
+@media(max-width:620px){.watch h1 br{display:none}.deal .ticks,#rentals-offer .safe{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}}
 </style></head><body data-page="Home">
 <header><div class="in"><a class="logo" href="./">NowProjects.ai</a><nav aria-label="On this page"><a href="#home-work">What we do</a><a href="#home-demo">Example</a><a href="#home-steps">How it works</a></nav><a class="btn" href="#home-contact">Talk to us</a></div></header><main><div class="in hero"><div><p class="eye">AI consulting for small businesses</p><h1>Build software.<br>Build skills.<br><em>Automate complex workflows.</em></h1><p class="lead">Tell us how the work gets done today. We build what is missing, teach AI your way of doing it, and connect the steps from start to finish.</p><div class="go"><a class="btn" href="#home-contact">Tell us what to build</a><a class="btn alt" href="#home-demo">See an example</a></div><small>You decide which steps wait for your approval.</small></div>
 <div class="card sum"><div><h2>New order, start to finish</h2><span class="eg">Example</span></div><ul><li>Read the request<b>1</b><span class="pill ok">Done</span></li><li>Check stock and calendar<b>2</b><span class="pill ok">Done</span></li><li>Price it your way<b>3</b><span class="pill ok">Done</span></li><li>Approve the quote<b>4</b><span class="pill blue">Your OK</span></li><li>Schedule the job<b>5</b><span class="pill amber">Next</span></li><li>Send the invoice<b>6</b><span class="pill amber">Next</span></li></ul><div class="meter"><p>Steps done before you step in<b>3 of 6</b></p><div aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div></div></div>
@@ -173,6 +201,18 @@ for(const d of document.querySelectorAll('.demo')){
     b.disabled=true;b.textContent='Approved';b.nextElementSibling.textContent='In a real setup, this would now be sent.';
   });
 }
+// The cost calculator on the rentals page.
+if(document.getElementById('r-c-hours')){
+  const n=k=>+document.getElementById('r-c-'+k).value,put=(id,x)=>document.getElementById(id).textContent=x;
+  const add=()=>{
+    for(const o of document.querySelectorAll('.sliders output'))o.textContent=o.dataset.pre+document.getElementById(o.htmlFor.value).value+o.dataset.post;
+    put('r-total','$'+(n('hours')*52*n('worth')+n('empty')*n('rent')).toLocaleString('en-US'));
+    put('r-hours',(n('hours')*52).toLocaleString('en-US')+' hours');
+  };
+  document.querySelector('.sliders').addEventListener('input',add);add();
+}
+// A plan button without a checkout link opens the form with "ready to sign up" picked.
+for(const a of document.querySelectorAll('[data-ready]'))a.addEventListener('click',()=>{document.getElementById('r-want1').checked=true});
 
 // Inquiry forms. They post to the same Google Apps Script the previous nowprojects.ai form used,
 // which reads: name, email, company, role, message. Which page the inquiry came from, and the
